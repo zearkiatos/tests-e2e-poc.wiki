@@ -1,4 +1,4 @@
-# Pruebas de extremo a extremo con Cypress y Kraken.
+# Evaluación de pros y contras de Cypress y Kraken
 
 A continuación se relaciona los pros y contras de las herramientas usadas en las pruebas de extremo a extremo al CMS Ghost en su versión 3.41.1.
 

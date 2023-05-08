@@ -11,7 +11,9 @@ A continuación se relaciona los pros y contras de las herramientas usadas en la
 * Tanto en el video como en la ejecución en browser las pruebas muestran el paso a paso de la ejecución
 * Cuando se utiliza a través del browser es posible visualizar que ocurrió en cada paso de la prueba
 * Es posible volver a ejecutar la prueba fácilmente con un click en la opción de recarga
+* La curva de aprendizaje de Cypress es sencilla, basta con configurar los primeros escenarios para familiarizarse y continuar trabajando
 
 ### Contras
 * Como toda herramienta requiere una curva de aprendizaje y por lo tanto al principio se dificulta llegar a los elementos del dom de la página que se está probando.
 * Cuando se ejecuta en modo headless al generar los videos de la prueba, la ejecución es más lenta.
+* Cuando se presentan errores de tipo funcional, por ejemplo, un campo con límite de caracteres la herramienta genera un error que no tiene nada que ver y esto ocasiona perdida de tiempo en la depuración, aunque también ayudó a identificar un error en Ghost

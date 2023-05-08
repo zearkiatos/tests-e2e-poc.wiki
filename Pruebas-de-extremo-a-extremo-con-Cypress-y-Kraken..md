@@ -24,3 +24,15 @@ A continuación se relaciona los pros y contras de las herramientas usadas en la
 * Puede entrar en conflictos con la aplicación de prueba ya que por ejemplo si se tiene iniciada la sesión en la aplicación y se inicia se sesión con cypress puede entrar en conflictos
 * Kraken se puede volver complicado en su curva de aprendizaje
 * Kraken y Cypress tienen muchos problemas de compatibilidad con versiones de node se tuvieron que hacer muchas pruebas con distintas versiones para llegar a la correcta y en algunos casos se uso la 14 que para Nodejs es la mínima LTS.
+
+
+## Kraken
+### Pros
+* La cantidad de código necesario para la creación de un escenario es poco en relación a cypress
+* Al tener el patrón Given When Then en su esencia es muy natural escribir el escenario y es muy interesante la forma en la que se asocia lo escrito en gherkin con código javascript para la ejecución de la prueba.
+* Es bastante rápido
+### Contras
+* Documentación escasa
+* Dificultad para entender la primera vez la herramienta precisamente va atado al punto anterior.
+* Dificultades para poner a funcionar el ambiente 
+* El scaffold no crea un package.json automáticamente y es necesario para instalar los paquetes de node, dicha tarea debe hacerse manual.

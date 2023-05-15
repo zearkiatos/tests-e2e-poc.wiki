@@ -2,8 +2,8 @@
 
 ## Semana 5
 
-### Evaluación de pros y contras de Cypress y Kraken [Ver aquí](https://github.com/zearkiatos/tests-e2e-poc/wiki/Pruebas-de-extremo-a-extremo-con-Cypress-y-Kraken.)
+### [Evaluación de pros y contras de Cypress y Kraken](https://github.com/zearkiatos/tests-e2e-poc/wiki/Pruebas-de-extremo-a-extremo-con-Cypress-y-Kraken.)
 
 ## Semana 6
 
-### Evaluación de pros y contras de resemble js y backstop js [Ver aquí](https://github.com/zearkiatos/tests-e2e-poc/wiki/Evaluaci%C3%B3n-de-pros-y-contras-de-resemble-js-y-backstop-js)
+### [Evaluación de pros y contras de resemble js y backstop js](https://github.com/zearkiatos/tests-e2e-poc/wiki/Evaluaci%C3%B3n-de-pros-y-contras-de-resemble-js-y-backstop-js)

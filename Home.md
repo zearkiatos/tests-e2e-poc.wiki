@@ -2,7 +2,7 @@
 
 ## Semana 5
 
-### [Lanzamiento de la iteración 1](Lanzamiento_iteración_1)
+### Evaluación de pros y contras de resemble js y backstop js
 
 ## Semana 6
 

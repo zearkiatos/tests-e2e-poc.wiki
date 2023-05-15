@@ -2,8 +2,8 @@
 
 ## Semana 5
 
-### Evaluación de pros y contras de resemble js y backstop js
+### Evaluación de pros y contras de Cypress y Kraken
 
 ## Semana 6
 
-### [Historias de usuario](Historias_de_usuario)
+### Evaluación de pros y contras de resemble js y backstop js

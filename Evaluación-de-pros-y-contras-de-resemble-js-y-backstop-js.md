@@ -16,6 +16,7 @@
 ## Backstop JS
 ### Pros
 * Generación detallada de informes
+* Al igual que Resemble JS, BackstopJS es una herramienta Open Source para pruebas en aplicaciones web
 
 
 ### Contras

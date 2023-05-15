@@ -5,11 +5,12 @@
 * Permite la comparación de imágenes sin la especificidad de un test creado
 * Existe documentación en internet acerca de sus características 
 * Facilidad de integración al ser basada en javascript
+* Es una herramienta Free y Open Source
 ### Contras
 * Solo funciona con chrome
 * Dificultad al comparar imágenes de distintos tamaños
 * Tarda la comparación de imágenes con esta herramienta
-
+* Teniendo en cuenta estas premisas, obliga a realizar una análisis y revisión de los resultados arrojados
 
 
 ## Backstop JS

@@ -1,10 +1,10 @@
-## Entrega semana 7
+# Entrega semana 7
 
-### Instrucciones de ejecución de escenarios
+## Instrucciones de ejecución de escenarios
 
 Instrucciones
 
-### 120 Escenarios de prueba
+## 120 Escenarios de prueba
 A continuación se relacionan los 120 escenarios de prueba con generación de datos.
 
 Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
@@ -133,7 +133,7 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 </pre>
 
 
-### Descripción de las estrategias usadas.
+## Descripción de las estrategias usadas.
 
 * Para las pruebas ejecutadas hemos usado tres estrategias de generación de datos: Pool de datos a priori, Pool de datos (pseudo) aleatorio dinámico y Escenario aleatorio.
 * Las estrategias de generación de datos se usaron en 120 escenarios de prueba con la siguiente distribución: 
@@ -144,8 +144,10 @@ Escenario aleatorio | 42
 Pool de datos (pseudo) aleatorio dinámico | 19
 Pool de datos a priori | 59
 
+### ¿Cómo se integran?
+
 * ### Escenario aleatorio: 
-Se hizo uso de faker js dentro del proyecto de pruebas de cypress y dentro del proyecto de pruebas de kraken. faker ya se estaba utilizando desde la primera versión de los escenarios por tanto para esta entrega solo fue necesario reutilizar lo ya implementado en los escenarios que hizo falta.
+Se hizo uso de faker js dentro del proyecto de pruebas de cypress y dentro del proyecto de pruebas de kraken. faker ya se estaba utilizando desde la primera versión de los escenarios por tanto para esta entrega solo fue necesario reutilizar lo ya implementado en los escenarios que hizo falta. Para integrarlo se instaló el paquete faker js con el comando `npm install --save-dev @faker-js/faker` y para usarlo dentro de cypress se importa en cada archivo de escenario de pruebas con la siguiente sentencia: `const { faker } = require('@faker-js/faker');` .  En el caso de kraken para hacer uso de faker se instaló en el proyecto de pruebas de kraken con el comando: `npm install --save-dev @faker-js/faker` y luego en el archivo step.js se incluye la siguiente sentencia para hacer uso de la librería `const { faker } = require('@faker-js/faker');`. Una vez importado el paquete tanto para kraken como para cypress se aprovecha el uso de faker asignando a variables la ejecución de alguno de los métodos de generación de datos que provee por ejemplo: `menuRandomUrl = faker.internet.url();` 
 
 * ### Pool de datos (pseudo) aleatorio dinámico:
 Para la generación de datos (pseudo) aleatorio dinámico usamos Mockaroo api configurando un conjunto de apis para cada escenario a partir de esquemas de datos definidos.

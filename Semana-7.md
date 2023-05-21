@@ -101,3 +101,12 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 90 | General setting (Social Account) | Kraken | Escenario aleatorio | faker
 
 </pre>
+
+
+### Descripción de las estrategias usadas.
+
+Descripción
+
+
+### Defectos detectados.
+

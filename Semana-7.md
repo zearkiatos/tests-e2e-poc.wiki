@@ -62,8 +62,8 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 51 | [Profile -Crear campo Fabook profile con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 52 | [Profile -Actualizar campo Twiter profile con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 53 | [Profile -Actualizar campo Bio  con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-54 | Profile -Actualizar campo old password vacio | cypress | Escenario aleatorio | Faker
-55 | Profile -Actualizar campo new Password vacio | cypress | Escenario aleatorio | Faker
+54 | [Profile -Actualizar campo old password vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
+55 | [Profile -Actualizar campo new Password vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
 56 | Profile -Actualizar campo Verify Password con password incorrecta | cypress | Escenario aleatorio | Faker
 57 | Profile -Actualizar campo old password con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
 58 | Profile -Actualizar campo new Password con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo

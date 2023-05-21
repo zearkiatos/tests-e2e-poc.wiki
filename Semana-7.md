@@ -144,6 +144,13 @@ Escenario aleatorio | 42
 Pool de datos (pseudo) aleatorio dinámico | 19
 Pool de datos a priori | 59
 
+
+Herramienta de pruebas | Total
+-- | --
+Cypress | 98
+Kraken | 22
+
+
 ### ¿Cómo se integran?
 
 * ### Escenario aleatorio: 

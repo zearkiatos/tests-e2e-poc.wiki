@@ -9,7 +9,7 @@ A continuación se relacionan los 120 escenarios de prueba con generación de da
 
 Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
 -- | -- | -- | -- | --
-1 | Ingresar al sistema correctamente y ver sitio | cypress | Pool de datos a priori | fixture
+1 | [Ingresar al sistema correctamente y ver sitio] (https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypres) | cypress | Pool de datos a priori | fixture
 2 | Ingreso fallido debido a correo electrónico incorrecto | cypress | Pool de datos a priori | Mockaroo
 3 | Ingreso fallido debido a contraseña incorrecta | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 4 | Crear una nueva página | cypress | Escenario aleatorio | Faker

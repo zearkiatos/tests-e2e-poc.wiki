@@ -1,6 +1,5 @@
 ## Entrega semana 7
 
-<pre ccp_infra_version="3" ccp_infra_timestamp="1684696914303" ccp_infra_user_hash="3935256508" ccp_infra_copy_id="dc35b7e3-ebc0-48fd-b763-188a27b00e5e" data-ccp-timestamp="1684696914303" style="font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0);">
 
 Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
 -- | -- | -- | -- | --

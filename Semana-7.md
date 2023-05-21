@@ -88,7 +88,7 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 77 | Diseño Navegación (Agergar menú secundario vacio con link pseudo aleatorio) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 78 | [Diseño Navegación (Agregar dato aleatorio menu principal)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L523) | Kraken | Escenario aleatorio | faker
 79 | [Code Injection (Agregar footer con dato a priori)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/apriori-tests/test-code-injection-page-apriori.cy.js#L16) | Cypress | Pool de datos a priori | Mockaroo
-80 | Code Injection (Agregar header con dato pseudo aleatorio) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+80 | [Code Injection (Agregar header con dato pseudo aleatorio)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/pseudo-random-tests/test-code-injection-page-pseudo-random.cy.js#L12) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 81 | Code Injection (Agregar footer con dato a priori) | Kraken | Escenario aleatorio | faker
 82 | Code Injection (Agregar header con dato pseudo aleatorio) | Kraken | Pool de datos a priori | Mockaroo
 83 | General setting (meta data title) | Cypress | Pool de datos a priori | Mockaroo

@@ -11,7 +11,7 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 -- | -- | -- | -- | --
 1 | [Ingresar al sistema correctamente y ver sitio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-signin-site-apriori.cy.js) | cypress | Pool de datos a priori | fixture
 2 | [Ingreso fallido debido a correo electrónico incorrecto](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-signin-site-user-incorrect-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-3 | Ingreso fallido debido a contraseña incorrecta | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+3 | [Ingreso fallido debido a contraseña incorrecta](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-signin-site-password-incorrect-pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 4 | Crear una nueva página | cypress | Escenario aleatorio | Faker
 5 | Crear una nueva página con campos opcionales | cypress | Pool de datos a priori | Mockaroo
 6 | Crear una página con título con caracteres especiales | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api

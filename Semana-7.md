@@ -2,6 +2,7 @@
 
 ### Instrucciones de ejecución de escenarios
 
+Instrucciones
 
 ### 120 Escenarios de prueba
 A continuación se relacionan los 120 escenarios de prueba con generación de datos.

@@ -1,5 +1,9 @@
 ## Entrega semana 7
 
+### Instrucciones de ejecución de escenarios
+
+
+### 120 Escenarios de prueba
 A continuación se relacionan los 120 escenarios de prueba con generación de datos.
 
 Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos

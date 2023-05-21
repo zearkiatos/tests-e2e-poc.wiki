@@ -32,7 +32,7 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 21 | [Invitar a un miembro a ghost](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-random.cy.js) | cypress | Escenario aleatorio | Faker
 22 | [Invitar a un miembro a ghost con una cuenta de correo de longitud superior a la máxima (80)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-with-longer-email-random.cy.js) | cypress | Escenario aleatorio | Faker
 23 | [Invitar a un miembro a ghost con un correo no válido](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-with-invalid-email-random.cy.js) | cypress | Escenario aleatorio | Faker
-24 | Ingresar al sistema correctamente y ver sitio | kraken | Pool de datos a priori | Mockaroo
+24 | [Ingresar al sistema correctamente y ver sitio](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L598) | kraken | Pool de datos a priori | Mockaroo
 25 | Ingreso fallido debido a correo electrónico incorrecto | kraken | Pool de datos a priori | Mockaroo
 26 | Ingreso fallido debido a contraseña incorrecta | kraken | Pool de datos a priori | Mockaroo
 27 | Crear una nuevo tag | kraken | Escenario aleatorio | Faker

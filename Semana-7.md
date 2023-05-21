@@ -99,13 +99,13 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 88 | General setting public language | Kraken | Escenario aleatorio | faker
 89 | General setting (Social Account) | Cypress | Escenario aleatorio | faker
 90 | General setting (Social Account) | Kraken | Escenario aleatorio | faker
-91 | Editar un tag existente | cypress | Escenario aleatorio | Faker
-92 | Editar un tag existente con nombre vacío | cypress | Escenario aleatorio | Faker
-93 | Editar un tag con un nombre mayor a 500 caracteres | cypress | Escenario aleatorio | Faker
-94 | Editar un tag habilitar opción Facebook Descripción | cypress | Escenario aleatorio | Faker
-95 | Editar un Post existente | cypress | Escenario aleatorio | Faker
+91 | [Editar un tag existente](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-random.cy.js) | cypress | Escenario aleatorio | Faker
+92 | [Editar un tag existente con nombre vacío](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-empty-name-random.cy.js) | cypress | Escenario aleatorio | Faker
+93 | [Editar un tag con un nombre mayor a 500 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-caracters-name-random.cy.js) | cypress | Escenario aleatorio | Faker
+94 | [Editar un tag habilitar opción Facebook Descripción](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-facebook-description-random.cy.js) | cypress | Escenario aleatorio | Faker
+95 | [Editar un Post existente](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-post-random.cy.js) | cypress | Escenario aleatorio | Faker
 96 | Editar un Post con más de 5000 caracteres en el cuerpo | cypress | Escenario aleatorio | Faker
-97 | Agregar nuevo miembro | cypress | Escenario aleatorio | Faker
+97 | [Agregar nuevo miembro](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-add-member-post-random.cy.js) | cypress | Escenario aleatorio | Faker
 98 | Agregar miembros con un correo de formato inválido | cypress | Escenario aleatorio | Faker
 99 | Agregar un nuevo miembro con todos los campos opcionales y obligatorios | cypress | Escenario aleatorio | Faker
 100 | Editar una página existente | cypress | Escenario aleatorio | Faker

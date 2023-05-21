@@ -108,11 +108,11 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 97 | [Agregar nuevo miembro](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-add-member-post-random.cy.js) | cypress | Escenario aleatorio | Faker
 98 | Agregar miembros con un correo de formato inválido | cypress | Escenario aleatorio | Faker
 99 | Agregar un nuevo miembro con todos los campos opcionales y obligatorios | cypress | Escenario aleatorio | Faker
-100 | Editar una página existente | cypress | Escenario aleatorio | Faker
+100 | [Editar una página existente](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-page-random.cy.js#L24) | cypress | Escenario aleatorio | Faker
 101 | Editar página con su contenido de más de 3000 caracteres | cypress | Escenario aleatorio | Faker
 102 | Editar miembros con nombre de 500 caracteres | cypress | Escenario aleatorio | Faker
 103 | Editar miembro con correo válido y nombre con más 300 caracteres especiales | cypress | Escenario aleatorio | Faker
-104 | Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Header) | cypress | Escenario aleatorio | Faker
+104 | [Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Header)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-code-injection-random.cy.js#L17) | cypress | Escenario aleatorio | Faker
 105 | Editar miembro agregando Tag con 800 caracteres | cypress | Escenario aleatorio | Faker
 106 | Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Footer) | cypress | Pool de datos a priori | Mockaroo
 107 | Editar un tag habilitar opción Twitter Descripción | cypress | Pool de datos a priori | Mockaroo

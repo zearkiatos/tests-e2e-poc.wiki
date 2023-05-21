@@ -135,7 +135,13 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 
 ### Descripción de las estrategias usadas.
 
-Descripción
+Estrategia | Total Escenarios
+-- | --
+Escenario aleatorio | 42
+pool de datos (pseudo) aleatorio dinámico | 19
+Pool de datos a priori | 59
+
+
 
 
 ### Defectos detectados.

@@ -19,19 +19,19 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 8 | [Crear una página con título con longitud superior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-post-longer-title-apriori.cy.js) | cypress | Pool de datos a priori | admin
 9 | [Crear una página con título con longitud inferior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-page-maximum-length-minus-one-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 10 | [Crear un nuevo post](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-new-post-random.cy.js) | cypress | Escenario aleatorio | Faker
-11 | Crear un nueva Post con campos opcionales | cypress | Pool de datos a priori | Mockaroo
-12 | Crear un Post con título con caracteres especiales | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo
-13 | Crear un post con una división o divider en el body | cypress | Escenario aleatorio | Mockaroo
-14 | Crear un Post con título con longitud superior al limite (255) | cypress | Pool de datos a priori | Mockaroo
-15 | Crear un Post con título con longitud inferior al limite (255) | cypress | Pool de datos a priori | Mockaroo
-16 | Crear un nuevo tag | cypress | Escenario aleatorio | Faker
-17 | Crear un nuevo tag con el nombre de más de 191 caracteres | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-18 | Crear un nuevo tag con la descripción de más de 500 caracteres | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-19 | Crear un nuevo tag con un color válido | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-20 | Crear un nuevo tag con un color no válido | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-21 | Invitar a un miembro a ghost | cypress | Escenario aleatorio | Faker
-22 | Invitar a un miembro a ghost con una cuenta de correo de longitud superior a la máxima (80) | cypress | Escenario aleatorio | Faker
-23 | Invitar a un miembro a ghost con un correo no válido | cypress | Escenario aleatorio | Faker
+11 | [Crear un nuevo Post con campos opcionales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-post-optional-fields-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+12 | [Crear un Post con título con caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-post-title-with-special-characters-pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo
+13 | [Crear un post con una división o divider en el body](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-post-with-divider-random.cy.js) | cypress | Escenario aleatorio | Mockaroo
+14 | [Crear un Post con título con longitud superior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-post-longer-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+15 | [Crear un Post con título con longitud inferior al limite (255)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-post-maximum-length-minus-one-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+16 | [Crear un nuevo tag](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-create-tag-random.cy.js) | cypress | Escenario aleatorio | Faker
+17 | [Crear un nuevo tag con el nombre de más de 191 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-tag-with-longer-title--pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+18 | [Crear un nuevo tag con la descripción de más de 500 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-tag-with-longer-description--pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+19 | [Crear un nuevo tag con un color válido](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-tag-with-valid-color-pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+20 | [Crear un nuevo tag con un color no válido](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/pseudo-random-tests/test-create-tag-with-invalid-color-pseudorandom.cy.js) | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+21 | [Invitar a un miembro a ghost](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-random.cy.js) | cypress | Escenario aleatorio | Faker
+22 | [Invitar a un miembro a ghost con una cuenta de correo de longitud superior a la máxima (80)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-with-longer-email-random.cy.js) | cypress | Escenario aleatorio | Faker
+23 | [Invitar a un miembro a ghost con un correo no válido](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-with-invalid-email-random.cy.js) | cypress | Escenario aleatorio | Faker
 24 | Ingresar al sistema correctamente y ver sitio | kraken | Pool de datos a priori | Mockaroo
 25 | Ingreso fallido debido a correo electrónico incorrecto | kraken | Pool de datos a priori | Mockaroo
 26 | Ingreso fallido debido a contraseña incorrecta | kraken | Pool de datos a priori | Mockaroo

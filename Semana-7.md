@@ -135,11 +135,26 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 
 ### Descripción de las estrategias usadas.
 
+* Para las pruebas ejecutadas hemos usado tres estrategias de generación de datos: Pool de datos a priori, Pool de datos (pseudo) aleatorio dinámico y Escenario aleatorio.
+* Las estrategias de generación de datos se usaron en 120 escenarios de prueba con la siguiente distribución: 
+
 Estrategia | Total Escenarios
 -- | --
 Escenario aleatorio | 42
-pool de datos (pseudo) aleatorio dinámico | 19
+Pool de datos (pseudo) aleatorio dinámico | 19
 Pool de datos a priori | 59
+
+* ### Escenario aleatorio: 
+Se hizo uso de faker js dentro del proyecto de pruebas de cypress y dentro del proyecto de pruebas de kraken. faker ya se estaba utilizando desde la primera versión de los escenarios por tanto para esta entrega solo fue necesario reutilizar lo ya implementado en los escenarios que hizo falta.
+
+* ### Pool de datos (pseudo) aleatorio dinámico:
+Para la generación de datos (pseudo) aleatorio dinámico usamos Mockaroo api configurando un conjunto de apis para cada escenario a partir de esquemas de datos definidos.
+En el caso de cypress se hizo uso del método request incorporado en cypress para realizar llamados al api con el metodo GET.
+En el caso de Kraken fue necesaria la instalación del paquete axios para el consumo de las apis expuestas por mockaroo también utilizando el método GET.
+
+* ### Pool de datos a priori:
+Para la generación de datos a priori se hizo uso esquemas de Mockaroo generando archivos en formato json que fueron importados al proyecto y que se incluyeron en la carpeta Mock/data tanto para [cypress](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/mock/data) como para [kraken](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/mock/data)
+También se consideró en el escenario de inicio de sesión exitoso el uso de un archivo de mixture como pool de datos a priori debido a que se hizo uso del  archivo existente ([login-data.json](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/fixtures/login-data.json)) donde reposan los datos de inicio de sesión.
 
 
 

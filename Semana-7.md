@@ -10,7 +10,7 @@ A continuación se relacionan los 120 escenarios de prueba con generación de da
 Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
 -- | -- | -- | -- | --
 1 | [Ingresar al sistema correctamente y ver sitio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-signin-site-apriori.cy.js) | cypress | Pool de datos a priori | fixture
-2 | Ingreso fallido debido a correo electrónico incorrecto | cypress | Pool de datos a priori | Mockaroo
+2 | [Ingreso fallido debido a correo electrónico incorrecto](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-signin-site-user-incorrect-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 3 | Ingreso fallido debido a contraseña incorrecta | cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 4 | Crear una nueva página | cypress | Escenario aleatorio | Faker
 5 | Crear una nueva página con campos opcionales | cypress | Pool de datos a priori | Mockaroo
@@ -99,6 +99,36 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 88 | General setting public language | Kraken | Escenario aleatorio | faker
 89 | General setting (Social Account) | Cypress | Escenario aleatorio | faker
 90 | General setting (Social Account) | Kraken | Escenario aleatorio | faker
+91 | Editar un tag existente | cypress | Escenario aleatorio | Faker
+92 | Editar un tag existente con nombre vacío | cypress | Escenario aleatorio | Faker
+93 | Editar un tag con un nombre mayor a 500 caracteres | cypress | Escenario aleatorio | Faker
+94 | Editar un tag habilitar opción Facebook Descripción | cypress | Escenario aleatorio | Faker
+95 | Editar un Post existente | cypress | Escenario aleatorio | Faker
+96 | Editar un Post con más de 5000 caracteres en el cuerpo | cypress | Escenario aleatorio | Faker
+97 | Agregar nuevo miembro | cypress | Escenario aleatorio | Faker
+98 | Agregar miembros con un correo de formato inválido | cypress | Escenario aleatorio | Faker
+99 | Agregar un nuevo miembro con todos los campos opcionales y obligatorios | cypress | Escenario aleatorio | Faker
+100 | Editar una página existente | cypress | Escenario aleatorio | Faker
+101 | Editar página con su contenido de más de 3000 caracteres | cypress | Escenario aleatorio | Faker
+102 | Editar miembros con nombre de 500 caracteres | cypress | Escenario aleatorio | Faker
+103 | Editar miembro con correo válido y nombre con más 300 caracteres especiales | cypress | Escenario aleatorio | Faker
+104 | Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Header) | cypress | Escenario aleatorio | Faker
+105 | Editar miembro agregando Tag con 800 caracteres | cypress | Escenario aleatorio | Faker
+106 | Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Footer) | cypress | Pool de datos a priori | Mockaroo
+107 | Editar un tag habilitar opción Twitter Descripción | cypress | Pool de datos a priori | Mockaroo
+108 | Editar un tag habilitar opción Meta data Descripción | cypress | Pool de datos a priori | Mockaroo
+109 | Editar un tag habilitar opción Meta data URL incorrecta | cypress | Pool de datos a priori | Mockaroo
+110 | Editar un tag habilitar opción Meta data Titulo con más de 300 caracteres | cypress | Pool de datos a priori | Mockaroo
+111 | Editar un tag habilitar opción Twitter Titulo - Correcto | cypress | Pool de datos a priori | Mockaroo
+112 | Editar un tag habilitar opción Facebook Titulo - Unicamente caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+113 | Editar un tag asignando un color Hexagecimal incorrecto | cypress | Pool de datos a priori | Mockaroo
+114 | Realizar la búsqueda de un miembro existente | cypress | Pool de datos a priori | Mockaroo
+115 | Editar un Tag existente con todos los campos opciones y obligatorios | cypress | Escenario aleatorio | Faker
+116 | Editar un Tag existente con todos los campos opciones y obligatorios unicamente con caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+117 | Editar un Tag existente con campos únicamente numericos | cypress | Pool de datos a priori | Mockaroo
+118 | Agregar nuevo miembro con campos únicamente numericos | cypress | Pool de datos a priori | Mockaroo
+119 | Editar un Tag únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
+120 | Edittar un Miembro únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
 
 </pre>
 

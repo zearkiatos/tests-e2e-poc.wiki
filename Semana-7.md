@@ -33,12 +33,12 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 22 | [Invitar a un miembro a ghost con una cuenta de correo de longitud superior a la máxima (80)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-with-longer-email-random.cy.js) | cypress | Escenario aleatorio | Faker
 23 | [Invitar a un miembro a ghost con un correo no válido](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-invite-member-with-invalid-email-random.cy.js) | cypress | Escenario aleatorio | Faker
 24 | [Ingresar al sistema correctamente y ver sitio](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L598) | kraken | Pool de datos a priori | Mockaroo
-25 | Ingreso fallido debido a correo electrónico incorrecto | kraken | Pool de datos a priori | Mockaroo
-26 | Ingreso fallido debido a contraseña incorrecta | kraken | Pool de datos a priori | Mockaroo
-27 | Crear una nuevo tag | kraken | Escenario aleatorio | Faker
-28 | Crear un nuevo tag con el nombre de más de 191 caracteres | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-29 | Crear un nuevo tag con la descripción de más de 500 caracteres | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
-30 | Crear un nuevo tag con un color no válido | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+25 | [Ingreso fallido debido a correo electrónico incorrecto](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L608) | kraken | Pool de datos a priori | Mockaroo
+26 | [Ingreso fallido debido a contraseña incorrecta](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L619) | kraken | Pool de datos a priori | Mockaroo
+27 | [Crear una nuevo tag](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L630) | kraken | Escenario aleatorio | Faker
+28 | [Crear un nuevo tag con el nombre de más de 191 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L654) | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+29 | [Crear un nuevo tag con la descripción de más de 500 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L674) | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+30 | [Crear un nuevo tag con un color no válido](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L697) | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 31 | Profile -Actualizar campo fullName vacio | cypress | Escenario aleatorio | Faker
 32 | Profile -Actualizar campo email vacio | cypress | Escenario aleatorio | Faker
 33 | Profile -Actualizar campo Location vacio | cypress | Escenario aleatorio | Faker

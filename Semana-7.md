@@ -128,7 +128,7 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 117 | Editar un Tag existente con campos únicamente numericos | cypress | Pool de datos a priori | Mockaroo
 118 | Agregar nuevo miembro con campos únicamente numericos | cypress | Pool de datos a priori | Mockaroo
 119 | Editar un Tag únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
-120 | Edittar un Miembro únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
+120 | Editar un Miembro únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
 
 </pre>
 

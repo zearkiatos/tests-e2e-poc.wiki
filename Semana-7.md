@@ -110,3 +110,5 @@ Descripción
 
 ### Defectos detectados.
 
+Id | Defecto | 
+-- | -- | 

@@ -1,5 +1,6 @@
 ## Entrega semana 7
 
+A continuación se relacionan los 120 escenarios de prueba con generación de datos.
 
 Escenario | Descripción de escenario | Herramienta | Estrategía | Generación de datos
 -- | -- | -- | -- | --
@@ -63,4 +64,35 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 58 | Profile -Actualizar campo new Password con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
 59 | Profile -Verificar que la Bio reciba 200 caracteres | cypress | Pool de datos a priori | Faker
 60 | Profile -Verificar que la Bio reciba menos de 200 caracteres | cypress | Pool de datos a priori | Faker
+61 | Post programados (publicar con campos vacios) | Cypress | Pool de datos a priori | Mockaroo
+62 | Post programados (publicar post con markdown) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+63 | Post programados (publicar con campos vacios) | Kraken | Pool de datos a priori | Mockaroo
+64 | Post programados (publicar post con markdown) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+65 | Post publicados (publicar post con HTML) | Cypress | Pool de datos a priori | Mockaroo
+66 | Post publicados (publicar post con bookmark) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+67 | Post publicados (publicar post con HTML) | Kraken | Pool de datos a priori | Mockaroo
+68 | Post publicados (publicar post con bookmark) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+69 | General Settings publication info (Change timezone) | Cypress | Pool de datos a priori | Mockaroo
+70 | General Settings publication info (Site title empty) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+71 | General Settings publication info (Change timezone) | Kraken | Pool de datos a priori | Mockaroo
+72 | General Settings publication info (Site title empty) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+73 | Diseño Navegación (Agregar link de navegación con dato aleatorio) | Cypress | Pool de datos a priori | Mockaroo
+74 | Diseño Navegación (Agregar opción a menú secundario) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+75 | Diseño Navegación (Agregar link de navegación con dato aleatorio) | Cypress | Escenario aleatorio | faker
+76 | Diseño Navegación (Agregar opción a menú secundario) | Kraken | Pool de datos a priori | Mockaroo
+77 | Diseño Navegación (Agergar menú secundario vacio con link pseudo aleatorio) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+78 | Diseño Navegación (Agregar dato aleatorio menu principal) | Kraken | Escenario aleatorio | faker
+79 | Code Injection (Agregar footer con dato a priori) | Cypress | Pool de datos a priori | Mockaroo
+80 | Code Injection (Agregar header con dato pseudo aleatorio) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+81 | Code Injection (Agregar footer con dato a priori) | Kraken | Escenario aleatorio | faker
+82 | Code Injection (Agregar header con dato pseudo aleatorio) | Kraken | Pool de datos a priori | Mockaroo
+83 | General setting (meta data title) | Cypress | Pool de datos a priori | Mockaroo
+84 | General setting (meta data (title) | Kraken | Pool de datos a priori | Mockaroo
+85 | Post scheduled error en fecha de publicación | Cypress | Pool de datos a priori | Mockaroo
+86 | Post scheduled error en fecha de publicación | Kraken | Pool de datos a priori | Mockaroo
+87 | General setting public language | Cypress | Escenario aleatorio | faker
+88 | General setting public language | Kraken | Escenario aleatorio | faker
+89 | General setting (Social Account) | Cypress | Escenario aleatorio | faker
+90 | General setting (Social Account) | Kraken | Escenario aleatorio | faker
+
 </pre>

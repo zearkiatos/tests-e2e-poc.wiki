@@ -64,11 +64,11 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 53 | [Profile -Actualizar campo Bio  con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 54 | [Profile -Actualizar campo old password vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
 55 | [Profile -Actualizar campo new Password vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
-56 | Profile -Actualizar campo Verify Password con password incorrecta | cypress | Escenario aleatorio | Faker
-57 | Profile -Actualizar campo old password con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
-58 | Profile -Actualizar campo new Password con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
-59 | Profile -Verificar que la Bio reciba 200 caracteres | cypress | Pool de datos a priori | Faker
-60 | Profile -Verificar que la Bio reciba menos de 200 caracteres | cypress | Pool de datos a priori | Faker
+56 | [Profile -Actualizar campo Verify Password con password incorrecta](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
+57 | [Profile -Actualizar campo old password con longitud superior a 200 caracteres ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-password-profile-page.cy.js)| cypress | Pool de datos a priori | Mockaroo
+58 | [Profile -Actualizar campo new Password con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-password-profile-page.cy.js) | cypress | Pool de datos a priori | Mockaroo
+59 | [Profile -Verificar que la Bio reciba 200 caracteres ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js)| cypress | Pool de datos a priori | Mockaroo
+60 | [Profile -Verificar que la Bio reciba menos de 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 61 | Post programados (publicar con campos vacios) | Cypress | Pool de datos a priori | Mockaroo
 62 | [Post programados (publicar post con markdown)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/pseudo-random-tests/test-create-scheduled-post-pseudo-random.cy.js) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 63 | [Post programados (publicar con campos vacios)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L382) | Kraken | Pool de datos a priori | Mockaroo

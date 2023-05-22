@@ -114,10 +114,10 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 84 | [General setting (meta data (title)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Pool de datos a priori | Mockaroo
 85 | [Post scheduled error en fecha de publicación](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-scheduled-post-apriori.cy.js) | Cypress | Pool de datos a priori | Mockaroo
 86 | [Post scheduled error en fecha de publicación](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Pool de datos a priori | Mockaroo
-87 | General setting public language | Cypress | Escenario aleatorio | faker
-88 | General setting public language | Kraken | Escenario aleatorio | faker
-89 | General setting (Social Account) | Cypress | Escenario aleatorio | faker
-90 | General setting (Social Account) | Kraken | Escenario aleatorio | faker
+87 | [General setting public language](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-publication-setting-page-random-test.cy.js) | Cypress | Escenario aleatorio | faker
+88 | [General setting public language](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Escenario aleatorio | faker
+89 | [General setting (Social Account)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-publication-setting-page-random-test.cy.js) | Cypress | Escenario aleatorio | faker
+90 | [General setting (Social Account)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Escenario aleatorio | faker
 91 | [Editar un tag existente](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-random.cy.js) | cypress | Escenario aleatorio | Faker
 92 | [Editar un tag existente con nombre vacío](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-empty-name-random.cy.js) | cypress | Escenario aleatorio | Faker
 93 | [Editar un tag con un nombre mayor a 500 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-caracters-name-random.cy.js) | cypress | Escenario aleatorio | Faker

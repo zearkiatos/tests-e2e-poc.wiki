@@ -4,7 +4,7 @@
 
 A continuación se puede encontrar las instrucciones para la ejecución de los escenarios de prueba con generación de datos.
 
-1. Clonar el repositorio con el comando: `git clone https://github.com/zearkiatos/tests-e2e-poc.git` 
+1. Clonar el repositorio con el comando: `git clone https://github.com/zearkiatos/tests-e2e-poc.git` y ubicarse en la rama develop
 2. Abrir el proyecto de pruebas clonado en su editor de preferencia, sugerimos Visual Studio Code
 3. Ejecución del proyecto de cypress 
 3.1.  ingresar a la carpeta tests-e2e-poc/cypress con el comando cd 

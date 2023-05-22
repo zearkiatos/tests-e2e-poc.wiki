@@ -23,6 +23,18 @@
 |FN020|Reset Password|Permite restablecer la contrasena de usuario|
 
 
+# 40 Escenarios con la toma de screenshots
+Escenarios
+
+# 10 Escenarios modificados para ejecución en la nueva versión de ghost (4.44.0)
+Escenarios
+
+# Código para la generación del reporte HTML de comparación de imágenes de la ejecución de pruebas
+enlace al código
+
+# 5 diferencias visuales
+diferencias visuales
+
 # Evaluación de pros y contras de resemble js y backstop js.
 
 ## Resemble JS
@@ -62,3 +74,5 @@
 * La configuración puede ser compleja y puede llevar algún tiempo obtener los resultados deseados.
 * Requiere una infraestructura adecuada para su ejecución, como un entorno de pruebas aislado.
 
+
+# Video de explicación del procedimiento realizado

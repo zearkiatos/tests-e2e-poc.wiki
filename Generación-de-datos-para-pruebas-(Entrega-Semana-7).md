@@ -207,3 +207,4 @@ Id | Defecto |
 [101](https://github.com/zearkiatos/tests-e2e-poc/issues/101)|Ghost no debería permitir crear un post con un titulo con caracteres especiales un post debería tener un título legible|
 [102](https://github.com/zearkiatos/tests-e2e-poc/issues/102)|Mensaje incorrecto al invitar un miembro con una dirección de correo extensa|
 [104](https://github.com/zearkiatos/tests-e2e-poc/issues/104)|Ghost permite crear un post sin título|
+[105](https://github.com/zearkiatos/tests-e2e-poc/issues/105)|Ghost permite agregar cualquier texto al modificar idioma de publicación|

@@ -104,16 +104,16 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 74 | [Diseño Navegación (Agregar opción a menú secundario)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/pseudo-random-tests/test-design-page-pseudo-random-test.cy.js#L11) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 75 | [Diseño Navegación (Agregar link de navegación con dato aleatorio)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-design-page-random-test.cy.js#L10) | Cypress | Escenario aleatorio | faker
 76 | [Diseño Navegación (Agregar opción a menú secundario)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Pool de datos a priori | Mockaroo
-77 | Diseño Navegación (Agergar menú secundario vacio con link pseudo aleatorio) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
+77 | [Diseño Navegación (Agregar menú secundario vacio con link pseudo aleatorio)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 78 | [Diseño Navegación (Agregar dato aleatorio menu principal)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L523) | Kraken | Escenario aleatorio | faker
 79 | [Code Injection (Agregar footer con dato a priori)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/apriori-tests/test-code-injection-page-apriori.cy.js#L16) | Cypress | Pool de datos a priori | Mockaroo
 80 | [Code Injection (Agregar header con dato pseudo aleatorio)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/pseudo-random-tests/test-code-injection-page-pseudo-random.cy.js#L12) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 81 | [Code Injection (Agregar footer con dato a priori)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Escenario aleatorio | faker
 82 | [Code Injection (Agregar header con dato pseudo aleatorio)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Pool de datos a priori | Mockaroo
-83 | General setting (meta data title) | Cypress | Pool de datos a priori | Mockaroo
-84 | General setting (meta data (title) | Kraken | Pool de datos a priori | Mockaroo
-85 | Post scheduled error en fecha de publicación | Cypress | Pool de datos a priori | Mockaroo
-86 | Post scheduled error en fecha de publicación | Kraken | Pool de datos a priori | Mockaroo
+83 | [General setting (meta data title)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-publication-setting-page-apriori.cy.js) | Cypress | Pool de datos a priori | Mockaroo
+84 | [General setting (meta data (title)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Pool de datos a priori | Mockaroo
+85 | [Post scheduled error en fecha de publicación](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-create-scheduled-post-apriori.cy.js) | Cypress | Pool de datos a priori | Mockaroo
+86 | [Post scheduled error en fecha de publicación](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/kraken/features/ghost.feature) | Kraken | Pool de datos a priori | Mockaroo
 87 | General setting public language | Cypress | Escenario aleatorio | faker
 88 | General setting public language | Kraken | Escenario aleatorio | faker
 89 | General setting (Social Account) | Cypress | Escenario aleatorio | faker

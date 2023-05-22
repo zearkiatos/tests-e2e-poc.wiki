@@ -132,7 +132,6 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 
 </pre>
 
-
 ## Descripción de las estrategias usadas.
 
 * Para las pruebas ejecutadas hemos usado tres estrategias de generación de datos: Pool de datos a priori, Pool de datos (pseudo) aleatorio dinámico y Escenario aleatorio.
@@ -166,9 +165,20 @@ y luego en el archivo [step.js](https://github.com/zearkiatos/tests-e2e-poc/blob
 `menuRandomUrl = faker.internet.url();` 
 
 * ### Pool de datos (pseudo) aleatorio dinámico:
-Para la generación de datos (pseudo) aleatorio dinámico usamos Mockaroo api configurando un conjunto de apis para cada escenario a partir de esquemas de datos definidos.
-En el caso de cypress se hizo uso del método request incorporado en cypress para realizar llamados al api con el metodo GET.
-En el caso de Kraken fue necesaria la instalación del paquete axios para el consumo de las apis expuestas por mockaroo también utilizando el método GET.
+Para la generación de datos (pseudo) aleatorio dinámico usamos Mock apis de Mockaroo configurando un conjunto de apis para cada escenario a partir de esquemas de datos definidos.
+
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/2749a2b5-2a6b-4699-9c41-26aef0614f79)
+
+
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/49864d76-dd9d-4459-8702-6da7761d6975)
+
+
+En el caso de cypress se hizo uso del método request incorporado en cypress para realizar llamados al api con el metodo GET, la lógica del consumo de las apis se delegó a clientes de api que se pueden encontrar en la carpeta [clientApi](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/clientApi).
+
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/45888a68-d30d-4ce8-bad6-9187c0f31cb1)
+
+
+En el caso de Kraken fue necesaria la instalación del paquete axios para el consumo de las apis expuestas por mockaroo también utilizando el método GET.  Para instalar axios utilizamos el comando `npm install axios`.  Una vez instalado axios se crearon un conjunto de clientes para el consumo de apis que se pueden ubicar en la carpeta [clientApi](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/clientApi) y al igual que con cypress se c
 
 * ### Pool de datos a priori:
 Para la generación de datos a priori se hizo uso esquemas de Mockaroo generando archivos en formato json que fueron importados al proyecto y que se incluyeron en la carpeta Mock/data tanto para [cypress](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/mock/data) como para [kraken](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/mock/data)

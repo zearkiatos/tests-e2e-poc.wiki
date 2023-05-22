@@ -127,17 +127,17 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 102 | Editar miembros con nombre de 500 caracteres | cypress | Escenario aleatorio | Faker
 103 | Editar miembro con correo válido y nombre con más 300 caracteres especiales | cypress | Escenario aleatorio | Faker
 104 | [Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Header)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/random-tests/test-update-tag-code-injection-random.cy.js#L17) | cypress | Escenario aleatorio | Faker
-105 | Editar miembro agregando Tag con 800 caracteres | cypress | Escenario aleatorio | Faker
-106 | Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Footer) | cypress | Pool de datos a priori | Mockaroo
-107 | Editar un tag habilitar opción Twitter Descripción | cypress | Pool de datos a priori | Mockaroo
-108 | Editar un tag habilitar opción Meta data Descripción | cypress | Pool de datos a priori | Mockaroo
-109 | Editar un tag habilitar opción Meta data URL incorrecta | cypress | Pool de datos a priori | Mockaroo
-110 | Editar un tag habilitar opción Meta data Titulo con más de 300 caracteres | cypress | Pool de datos a priori | Mockaroo
-111 | Editar un tag habilitar opción Twitter Titulo - Correcto | cypress | Pool de datos a priori | Mockaroo
-112 | Editar un tag habilitar opción Facebook Titulo - Unicamente caracteres especiales | cypress | Pool de datos a priori | Mockaroo
-113 | Editar un tag asignando un color Hexagecimal incorrecto | cypress | Pool de datos a priori | Mockaroo
-114 | Realizar la búsqueda de un miembro existente | cypress | Pool de datos a priori | Mockaroo
-115 | Editar un Tag existente con todos los campos opciones y obligatorios | cypress | Escenario aleatorio | Faker
+105 | [Editar miembro agregando Tag con 800 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-update-member-adding-tag-max-value-random.cy.js) | cypress | Escenario aleatorio | Faker
+106 | [Editar Tags habilitando opción Code Injection con parrafo de 1000 caracteres (Footer)](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-code-injection-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+107 | [Editar un tag habilitar opción Twitter Descripción](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-twitter-description-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+108 | [Editar un tag habilitar opción Meta data Descripción](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-meta-description-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+109 | [Editar un tag habilitar opción Meta data URL incorrecta](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-meta-url-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+110 | [Editar un tag habilitar opción Meta data Titulo con más de 300 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-meta-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+111 | [Editar un tag habilitar opción Twitter Titulo - Correcto](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-twitter-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+112 | [Editar un tag habilitar opción Facebook Titulo - Unicamente caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-facebook-title-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+113 | [Editar un tag asignando un color Hexagecimal incorrecto](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-wrong-color-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+114 | [Realizar la búsqueda de un miembro existente](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-search-existing-member-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+115 | [Editar un Tag existente con todos los campos opcionales y obligatorios](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/random-tests/test-update-tag-all-fields-random.cy.js) | cypress | Escenario aleatorio | Faker
 116 | [Editar un Tag existente con todos los campos opcionales y obligatorios unicamente con caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-all-fields-special-characters-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 117 | [Editar un Tag existente con campos únicamente numericos](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-all-fields-numbers-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 118 | [Agregar nuevo miembro con campos únicamente numericos](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-add-member-all-fields-numbers-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo

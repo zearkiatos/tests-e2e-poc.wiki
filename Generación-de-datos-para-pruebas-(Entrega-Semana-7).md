@@ -2,7 +2,21 @@
 
 ## Instrucciones de ejecución de escenarios
 
-Instrucciones
+A continuación se puede encontrar las instrucciones para la ejecución de los escenarios de prueba con generación de datos.
+
+1. Clonar el repositorio con el comando: `git clone https://github.com/zearkiatos/tests-e2e-poc.git` 
+2. Abrir el proyecto de pruebas clonado en su editor de preferencia, sugerimos Visual Studio Code
+3. Ejecución del proyecto de cypress 
+3.1.  ingresar a la carpeta tests-e2e-poc/cypress con el comando cd 
+3.2. ejecutar el comando `npm install` para que las dependencias del proyecto se instalen
+3.3. ejecutar las pruebas con el comando `cypress open` o si se desea en modo headless con el comando `cypress aun headless`. 
+4. Ejecución del proyecto de kraken 
+4.1.  ingresar a la carpeta tests-e2e-poc/kraken con el comando cd 
+4.2. ejecutar el comando `npm install` para que las dependencias del proyecto se instalen
+4.3. ejecutar las pruebas con el comando `npx kraken-node run` 
+
+
+Nota: si se ejecuta en un sistema Mac o Linux utilizar el comando sudo. 
 
 ## 120 Escenarios de prueba
 A continuación se relacionan los 120 escenarios de prueba con generación de datos.

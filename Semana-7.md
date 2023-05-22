@@ -178,11 +178,20 @@ En el caso de cypress se hizo uso del método request incorporado en cypress par
 ![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/45888a68-d30d-4ce8-bad6-9187c0f31cb1)
 
 
-En el caso de Kraken fue necesaria la instalación del paquete axios para el consumo de las apis expuestas por mockaroo también utilizando el método GET.  Para instalar axios utilizamos el comando `npm install axios`.  Una vez instalado axios se crearon un conjunto de clientes para el consumo de apis que se pueden ubicar en la carpeta [clientApi](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/clientApi) y al igual que con cypress se c
+En el caso de Kraken fue necesaria la instalación del paquete axios para el consumo de las apis expuestas por mockaroo también utilizando el método GET.  Para instalar axios utilizamos el comando `npm install axios`.  Una vez instalado axios se crearon un conjunto de clientes para el consumo de apis que se pueden ubicar en la carpeta [clientApi](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/clientApi) y al igual que con cypress se consumió las apis de mockaroo desde los clientes de api construidos:
+
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/cacc6e45-f2a8-4e63-9852-e74b989d8dc1)
+
 
 * ### Pool de datos a priori:
 Para la generación de datos a priori se hizo uso esquemas de Mockaroo generando archivos en formato json que fueron importados al proyecto y que se incluyeron en la carpeta Mock/data tanto para [cypress](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/mock/data) como para [kraken](https://github.com/zearkiatos/tests-e2e-poc/tree/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/mock/data)
-También se consideró en el escenario de inicio de sesión exitoso el uso de un archivo de mixture como pool de datos a priori debido a que se hizo uso del  archivo existente ([login-data.json](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/fixtures/login-data.json)) donde reposan los datos de inicio de sesión.
+
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/131a6e32-dda8-424f-a25a-8b3c75e1f159)
+
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/f5f5e26c-826c-49bd-a7f3-c84d29693d28)
+
+
+También se consideró en el escenario de [inicio de sesión exitoso](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/apriori-tests/test-signin-site-apriori.cy.js#L4) (para el caso de cypress) el uso de un archivo de fixture como pool de datos a priori debido a que se hizo uso del  archivo existente ([login-data.json](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/fixtures/login-data.json)) donde reposan los datos de inicio de sesión.
 
 
 

@@ -200,3 +200,4 @@ También se consideró en el escenario de [inicio de sesión exitoso](https://gi
 
 Id | Defecto | 
 -- | -- | 
+[97](https://github.com/zearkiatos/tests-e2e-poc/issues/97)|Ghost revela información que vulnera las cuentas de usuario al iniciar sesión|

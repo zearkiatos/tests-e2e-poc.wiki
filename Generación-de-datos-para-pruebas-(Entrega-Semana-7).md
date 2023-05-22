@@ -138,11 +138,11 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 113 | Editar un tag asignando un color Hexagecimal incorrecto | cypress | Pool de datos a priori | Mockaroo
 114 | Realizar la búsqueda de un miembro existente | cypress | Pool de datos a priori | Mockaroo
 115 | Editar un Tag existente con todos los campos opciones y obligatorios | cypress | Escenario aleatorio | Faker
-116 | Editar un Tag existente con todos los campos opciones y obligatorios unicamente con caracteres especiales | cypress | Pool de datos a priori | Mockaroo
-117 | Editar un Tag existente con campos únicamente numericos | cypress | Pool de datos a priori | Mockaroo
-118 | Agregar nuevo miembro con campos únicamente numericos | cypress | Pool de datos a priori | Mockaroo
-119 | Editar un Tag únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
-120 | Editar un Miembro únicamente con campos opcionales | cypress | Pool de datos a priori | Mockaroo
+116 | [Editar un Tag existente con todos los campos opcionales y obligatorios unicamente con caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-all-fields-special-characters-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+117 | [Editar un Tag existente con campos únicamente numericos](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-all-fields-numbers-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+118 | [Agregar nuevo miembro con campos únicamente numericos](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-add-member-all-fields-numbers-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+119 | [Editar un Tag únicamente con campos opcionales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-tag-optional-fields-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+120 | [Editar un Miembro únicamente con campos opcionales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-member-optional-fields-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 
 </pre>
 

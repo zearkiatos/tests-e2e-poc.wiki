@@ -62,32 +62,32 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 32 | [Profile -Actualizar campo email vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#LL184C7-L184C29)| cypress | Escenario aleatorio | Faker
 33 | [Profile -Actualizar campo Location vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L211)| cypress | Escenario aleatorio | Faker
 34 | [Profile -Actualizar campo Website vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L238) | cypress | Escenario aleatorio | Faker
-35 | Profile -Crear campo Fabook profile vacio | cypress | Escenario aleatorio | Faker
-36 | Profile -Actualizar campo Twiter profile vacio | cypress | Escenario aleatorio | Faker
-37 | [Profile -Actualizar campo Bio  vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
-38 | [Profile -Actualizar campo fullName caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-39 | [Profile -Actualizar campo Slug caracteres especiales ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js)| cypress | Pool de datos a priori | Mockaroo
-40 | [Profile -Actualizar campo email caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-41 | P[rofile -Actualizar campo Location caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-42 | [Profile -Actualizar campo Website caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-43 | [Profile -Crear campo Fabook profile caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-44 | [Profile -Crear campo Twiter profile caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-45 | [Profile -Actualizar campo Bio profile caracteres especiales ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js)| cypress | Pool de datos a priori | Mockaroo
-46 | [Profile -Actualizar campo fullName con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-47 | [Profile -Actualizar campo Slug con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-48 | [Profile -Actualizar campo email con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-49 | [Profile -Actualizar campo Location con longitud superior a 200 caracteres ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js)| cypress | Pool de datos a priori | Mockaroo
-50 | [Profile -Actualizar campo Website con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-51 | [Profile -Crear campo Fabook profile con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-52 | [Profile -Actualizar campo Twiter profile con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-53 | [Profile -Actualizar campo Bio  con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
-54 | [Profile -Actualizar campo old password vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
-55 | [Profile -Actualizar campo new Password vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
-56 | [Profile -Actualizar campo Verify Password con password incorrecta](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-password.cy.js) | cypress | Escenario aleatorio | Faker
-57 | [Profile -Actualizar campo old password con longitud superior a 200 caracteres ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-password-profile-page.cy.js)| cypress | Pool de datos a priori | Mockaroo
-58 | [Profile -Actualizar campo new Password con longitud superior a 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-password-profile-page.cy.js) | cypress | Pool de datos a priori | Mockaroo
-59 | [Profile -Verificar que la Bio reciba 200 caracteres ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js)| cypress | Pool de datos a priori | Mockaroo
-60 | [Profile -Verificar que la Bio reciba menos de 200 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
+35 | [Profile -Crear campo Fabook profile vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L265) | cypress | Escenario aleatorio | Faker
+36 | [Profile -Actualizar campo Twiter profile vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L292) | cypress | Escenario aleatorio | Faker
+37 | [Profile -Actualizar campo Bio  vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L319) | cypress | Escenario aleatorio | Faker
+38 | Profile -Actualizar campo fullName caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+39 | Profile -Actualizar campo Slug caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+40 | Profile -Actualizar campo email caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+41 | Profile -Actualizar campo Location caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+42 | Profile -Actualizar campo Website caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+43 | Profile -Crear campo Fabook profile caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+44 | Profile -Crear campo Twiter profile caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+45 | Profile -Actualizar campo Bio profile caracteres especiales | cypress | Pool de datos a priori | Mockaroo
+46 | Profile -Actualizar campo fullName con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+47 | Profile -Actualizar campo Slug con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+48 | Profile -Actualizar campo email con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+49 | [Profile -Actualizar campo Location con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+50 | [Profile -Actualizar campo Website con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+51 | [Profile -Crear campo Fabook profile con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+52 | [Profile -Actualizar campo Twiter profile con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+53 | [Profile -Actualizar campo Bio  con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+54 | [Profile -Actualizar campo old password vacio | cypress | Escenario aleatorio | Faker
+55 | [Profile -Actualizar campo new Password vacio | cypress | Escenario aleatorio | Faker
+56 | [Profile -Actualizar campo Verify Password con password incorrecta| cypress | Escenario aleatorio | Faker
+57 | [Profile -Actualizar campo old password con longitud superior a 200 caracteres| cypress | Pool de datos a priori | Mockaroo
+58 | [Profile -Actualizar campo new Password con longitud superior a 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+59 | [Profile -Verificar que la Bio reciba 200 caracteres | cypress | Pool de datos a priori | Mockaroo
+60 | [Profile -Verificar que la Bio reciba menos de 200 caracteres | cypress | Pool de datos a priori | Mockaroo
 61 | Post programados (publicar con campos vacios) | Cypress | Pool de datos a priori | Mockaroo
 62 | [Post programados (publicar post con markdown)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/cypress/cypress/e2e/pseudo-random-tests/test-create-scheduled-post-pseudo-random.cy.js) | Cypress | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 63 | [Post programados (publicar con campos vacios)](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L382) | Kraken | Pool de datos a priori | Mockaroo

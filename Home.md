@@ -6,4 +6,8 @@
 
 ## Semana 6
 
-### [Evaluación de pros y contras de resemble js y backstop js](https://github.com/zearkiatos/tests-e2e-poc/wiki/Evaluaci%C3%B3n-de-pros-y-contras-de-resemble-js-y-backstop-js)
+### [Pruebas de regresión Visual (Entrega semana 6)](https://github.com/zearkiatos/tests-e2e-poc/wiki/Pruebas-de-regresi%C3%B3n-Visual-(Entrega-semana-6))
+
+## Semana 7
+
+### [Generación de datos para pruebas (Entrega Semana 7)](https://github.com/zearkiatos/tests-e2e-poc/wiki/Generaci%C3%B3n-de-datos-para-pruebas-(Entrega-Semana-7))

@@ -227,3 +227,4 @@ Id | Defecto |
 [102](https://github.com/zearkiatos/tests-e2e-poc/issues/102)|Mensaje incorrecto al invitar un miembro con una dirección de correo extensa|
 [104](https://github.com/zearkiatos/tests-e2e-poc/issues/104)|Ghost permite crear un post sin título|
 [105](https://github.com/zearkiatos/tests-e2e-poc/issues/105)|Ghost permite agregar cualquier texto al modificar idioma de publicación|
+[108](https://github.com/zearkiatos/tests-e2e-poc/issues/108)|Ghost - Error en la creación de Tags sin nombre|

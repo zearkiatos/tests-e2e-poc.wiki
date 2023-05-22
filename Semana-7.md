@@ -205,3 +205,4 @@ Id | Defecto |
 [99](https://github.com/zearkiatos/tests-e2e-poc/issues/99)|Ghost permite crear una página sin título|
 [100](https://github.com/zearkiatos/tests-e2e-poc/issues/100)|Ghost permite crear páginas con títulos que tienen caracteres especiales|
 [101](https://github.com/zearkiatos/tests-e2e-poc/issues/101)|Ghost no debería permitir crear un post con un titulo con caracteres especiales un post debería tener un título legible|
+[102](https://github.com/zearkiatos/tests-e2e-poc/issues/102)|Mensaje incorrecto al invitar un miembro con una dirección de correo extensa|

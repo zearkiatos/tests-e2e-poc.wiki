@@ -14,6 +14,11 @@ A continuación se puede encontrar las instrucciones para la ejecución de los e
 4.1.  ingresar a la carpeta tests-e2e-poc/kraken con el comando cd 
 4.2. ejecutar el comando `npm install` para que las dependencias del proyecto se instalen
 4.3. ejecutar las pruebas con el comando `npx kraken-node run` 
+5. Los 120 escenarios creados para esta entrega pueden encontrarse en las carpetas: apriori-tests , pseudo-random-tests , random-tests dentro de la ruta tests-e2e-poc/cypress/e2e para cypress.
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/db0deec8-780a-40c4-976b-4a968e6b6917)
+En el caso de kraken los escenarios creados pueden encontrarse dentro del archivo  ghost.feature  en la ruta tests-e2e-poc/kraken/features/ghost.feature y los escenarios para las pruebas de generación de datos pueden ser ubicados a partir de la línea 382 correspondiente al escenario número 14.
+![image](https://github.com/zearkiatos/tests-e2e-poc/assets/48004607/39d63327-2791-4e29-a0e9-3469fe569f1d)
+
 
 
 Nota: si se ejecuta en un sistema Mac o Linux utilizar el comando sudo. 

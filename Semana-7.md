@@ -203,4 +203,4 @@ Id | Defecto |
 [97](https://github.com/zearkiatos/tests-e2e-poc/issues/97)|Ghost revela información que vulnera las cuentas de usuario al iniciar sesión|
 [98](https://github.com/zearkiatos/tests-e2e-poc/issues/98)|Ghost revela información que vulnera las contraseñas de los usuarios al iniciar sesión|
 [99](https://github.com/zearkiatos/tests-e2e-poc/issues/99)|Ghost permite crear una página sin título|
-[100](https://github.com/zearkiatos/tests-e2e-poc/issues/100)|https://github.com/zearkiatos/tests-e2e-poc/issues/100|
+[100](https://github.com/zearkiatos/tests-e2e-poc/issues/100)|Ghost permite crear páginas con títulos que tienen caracteres especiales|

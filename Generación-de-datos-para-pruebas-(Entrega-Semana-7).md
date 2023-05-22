@@ -59,11 +59,11 @@ Escenario | Descripción de escenario | Herramienta | Estrategía | Generación 
 29 | [Crear un nuevo tag con la descripción de más de 500 caracteres](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L674) | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 30 | [Crear un nuevo tag con un color no válido](https://github.com/zearkiatos/tests-e2e-poc/blob/4bab2fca300af7ea37d9d5352b8cb2445af2ee16/kraken/features/ghost.feature#L697) | kraken | pool de datos (pseudo) aleatorio dinámico | Mockaroo Api
 31 | [Profile -Actualizar campo fullName vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#LL157C7-L157C33)o | cypress | Escenario aleatorio | Faker
-32 | [Profile -Actualizar campo email vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
-33 | [Profile -Actualizar campo Location vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
-34 | [Profile -Actualizar campo Website vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
-35 | P[rofile -Crear campo Fabook profile vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
-36 | [Profile -Actualizar campo Twiter profile vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
+32 | [Profile -Actualizar campo email vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#LL184C7-L184C29)| cypress | Escenario aleatorio | Faker
+33 | [Profile -Actualizar campo Location vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L211)| cypress | Escenario aleatorio | Faker
+34 | [Profile -Actualizar campo Website vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/dc51c00306419665f180f87ecfd06633b20c1e80/cypress/cypress/e2e/test-update-profile.cy.js#L238) | cypress | Escenario aleatorio | Faker
+35 | Profile -Crear campo Fabook profile vacio | cypress | Escenario aleatorio | Faker
+36 | Profile -Actualizar campo Twiter profile vacio | cypress | Escenario aleatorio | Faker
 37 | [Profile -Actualizar campo Bio  vacio](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/test-update-profile.cy.js) | cypress | Escenario aleatorio | Faker
 38 | [Profile -Actualizar campo fullName caracteres especiales](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js) | cypress | Pool de datos a priori | Mockaroo
 39 | [Profile -Actualizar campo Slug caracteres especiales ](https://github.com/zearkiatos/tests-e2e-poc/blob/develop/cypress/cypress/e2e/apriori-tests/test-update-profile-page-apriori.cy.js)| cypress | Pool de datos a priori | Mockaroo

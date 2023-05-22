@@ -204,3 +204,4 @@ Id | Defecto |
 [98](https://github.com/zearkiatos/tests-e2e-poc/issues/98)|Ghost revela información que vulnera las contraseñas de los usuarios al iniciar sesión|
 [99](https://github.com/zearkiatos/tests-e2e-poc/issues/99)|Ghost permite crear una página sin título|
 [100](https://github.com/zearkiatos/tests-e2e-poc/issues/100)|Ghost permite crear páginas con títulos que tienen caracteres especiales|
+[101](https://github.com/zearkiatos/tests-e2e-poc/issues/101)|Ghost no debería permitir crear un post con un titulo con caracteres especiales un post debería tener un título legible|
